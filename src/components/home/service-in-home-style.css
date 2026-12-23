@@ -1,0 +1,8 @@
+.numb {
+    -webkit-text-stroke: 1px rgba(0, 0, 0, 0.1);
+    color: transparent;
+}
+
+.numb-hover {
+    -webkit-text-stroke: 1px rgba(255, 0, 0, 0.1);
+}

@@ -1,0 +1,12 @@
+.Toastify__toast-theme--light {
+    color: white;
+    background-color: rgb(0, 128, 0);
+}
+
+.Toastify__toast-theme--light.Toastify__toast--error {
+    background-color: #c62828;
+}
+
+.Toastify__toast-theme--light .Toastify__toast-icon svg {
+    fill: white;
+}
